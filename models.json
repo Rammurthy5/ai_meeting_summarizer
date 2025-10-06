@@ -1,0 +1,612 @@
+{
+  "models": [
+    {
+      "id": "models/embedding-gecko-001",
+      "input_token_limit": 1024,
+      "output_token_limit": 1,
+      "supported_generation_methods": [
+        "embedText",
+        "countTextTokens"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-pro-preview-03-25",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-preview-05-20",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-lite-preview-06-17",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-pro-preview-05-06",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-pro-preview-06-05",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-pro",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-flash-exp",
+      "input_token_limit": 1048576,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "bidiGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-flash",
+      "input_token_limit": 1048576,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-flash-001",
+      "input_token_limit": 1048576,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-flash-lite-001",
+      "input_token_limit": 1048576,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-flash-lite",
+      "input_token_limit": 1048576,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-flash-lite-preview-02-05",
+      "input_token_limit": 1048576,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-flash-lite-preview",
+      "input_token_limit": 1048576,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-pro-exp",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-pro-exp-02-05",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-exp-1206",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-flash-thinking-exp-01-21",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-flash-thinking-exp",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-flash-thinking-exp-1219",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-preview-tts",
+      "input_token_limit": 8192,
+      "output_token_limit": 16384,
+      "supported_generation_methods": [
+        "countTokens",
+        "generateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-pro-preview-tts",
+      "input_token_limit": 8192,
+      "output_token_limit": 16384,
+      "supported_generation_methods": [
+        "countTokens",
+        "generateContent"
+      ]
+    },
+    {
+      "id": "models/learnlm-2.0-flash-experimental",
+      "input_token_limit": 1048576,
+      "output_token_limit": 32768,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemma-3-1b-it",
+      "input_token_limit": 32768,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemma-3-4b-it",
+      "input_token_limit": 32768,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemma-3-12b-it",
+      "input_token_limit": 32768,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemma-3-27b-it",
+      "input_token_limit": 131072,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemma-3n-e4b-it",
+      "input_token_limit": 8192,
+      "output_token_limit": 2048,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemma-3n-e2b-it",
+      "input_token_limit": 8192,
+      "output_token_limit": 2048,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemini-flash-latest",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-flash-lite-latest",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-pro-latest",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-lite",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-image-preview",
+      "input_token_limit": 32768,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-image",
+      "input_token_limit": 32768,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-preview-09-2025",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-lite-preview-09-2025",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-robotics-er-1.5-preview",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "generateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/embedding-001",
+      "input_token_limit": 2048,
+      "output_token_limit": 1,
+      "supported_generation_methods": [
+        "embedContent"
+      ]
+    },
+    {
+      "id": "models/text-embedding-004",
+      "input_token_limit": 2048,
+      "output_token_limit": 1,
+      "supported_generation_methods": [
+        "embedContent"
+      ]
+    },
+    {
+      "id": "models/gemini-embedding-exp-03-07",
+      "input_token_limit": 8192,
+      "output_token_limit": 1,
+      "supported_generation_methods": [
+        "embedContent",
+        "countTextTokens",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemini-embedding-exp",
+      "input_token_limit": 8192,
+      "output_token_limit": 1,
+      "supported_generation_methods": [
+        "embedContent",
+        "countTextTokens",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemini-embedding-001",
+      "input_token_limit": 2048,
+      "output_token_limit": 1,
+      "supported_generation_methods": [
+        "embedContent",
+        "countTextTokens",
+        "countTokens",
+        "asyncBatchEmbedContent"
+      ]
+    },
+    {
+      "id": "models/aqa",
+      "input_token_limit": 7168,
+      "output_token_limit": 1024,
+      "supported_generation_methods": [
+        "generateAnswer"
+      ]
+    },
+    {
+      "id": "models/imagen-3.0-generate-002",
+      "input_token_limit": 480,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "predict"
+      ]
+    },
+    {
+      "id": "models/imagen-4.0-generate-preview-06-06",
+      "input_token_limit": 480,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "predict"
+      ]
+    },
+    {
+      "id": "models/imagen-4.0-ultra-generate-preview-06-06",
+      "input_token_limit": 480,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "predict"
+      ]
+    },
+    {
+      "id": "models/imagen-4.0-generate-001",
+      "input_token_limit": 480,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "predict"
+      ]
+    },
+    {
+      "id": "models/imagen-4.0-ultra-generate-001",
+      "input_token_limit": 480,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "predict"
+      ]
+    },
+    {
+      "id": "models/imagen-4.0-fast-generate-001",
+      "input_token_limit": 480,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "predict"
+      ]
+    },
+    {
+      "id": "models/veo-2.0-generate-001",
+      "input_token_limit": 480,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "predictLongRunning"
+      ]
+    },
+    {
+      "id": "models/veo-3.0-generate-preview",
+      "input_token_limit": 480,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "predictLongRunning"
+      ]
+    },
+    {
+      "id": "models/veo-3.0-fast-generate-preview",
+      "input_token_limit": 480,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "predictLongRunning"
+      ]
+    },
+    {
+      "id": "models/veo-3.0-generate-001",
+      "input_token_limit": 480,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "predictLongRunning"
+      ]
+    },
+    {
+      "id": "models/veo-3.0-fast-generate-001",
+      "input_token_limit": 480,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "predictLongRunning"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-preview-native-audio-dialog",
+      "input_token_limit": 131072,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "countTokens",
+        "bidiGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-exp-native-audio-thinking-dialog",
+      "input_token_limit": 131072,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "countTokens",
+        "bidiGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.0-flash-live-001",
+      "input_token_limit": 131072,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "bidiGenerateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemini-live-2.5-flash-preview",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "bidiGenerateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-live-preview",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_generation_methods": [
+        "bidiGenerateContent",
+        "countTokens"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-native-audio-latest",
+      "input_token_limit": 131072,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "countTokens",
+        "bidiGenerateContent"
+      ]
+    },
+    {
+      "id": "models/gemini-2.5-flash-native-audio-preview-09-2025",
+      "input_token_limit": 131072,
+      "output_token_limit": 8192,
+      "supported_generation_methods": [
+        "countTokens",
+        "bidiGenerateContent"
+      ]
+    }
+  ]
+}

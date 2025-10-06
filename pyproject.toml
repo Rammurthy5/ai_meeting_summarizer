@@ -1,0 +1,42 @@
+[project]
+name = "ai_meeting_summarizer"
+version = "0.1.0"
+description = "A production-grade AI meeting summarizer"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "openai",
+    "langchain",
+    "langchain-community",
+    "langchain-openai",
+    "langchain-google-genai",
+    "faiss-cpu",
+    "python-dotenv",
+    "python-multipart",
+    "google-generativeai",
+    "huggingface-hub",
+    "streamlit"
+]
+
+[project.optional-dependencies]
+dev = [
+    "watchdog",
+    "pytest",
+    "black",
+    "mypy",
+    "ruff"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+sources = ["src"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["ai_meeting_summarizer"]
+
+[tool.streamlit]
+server.headless = true
+
