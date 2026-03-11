@@ -4,14 +4,19 @@ import os
 from fastapi import FastAPI, UploadFile, Form
 from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.llms import OpenAI, HuggingFaceHub
-from langchain.chains import RetrievalQA
 from langchain_community.vectorstores import FAISS
 from langchain_openai import OpenAIEmbeddings
+from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain_google_genai import ChatGoogleGenerativeAI
+
+from langchain_core.prompts import ChatPromptTemplate
+from langchain_core.output_parsers import StrOutputParser
+from langchain_core.runnables import RunnablePassthrough
+
 from dotenv import load_dotenv
 from config import (
     TEMPERATURE,
@@ -39,6 +44,18 @@ app.add_middleware(
 db = None  # FAISS memory vector store (global)
 last_provider = None  # track which provider created the index
 
+
+prompt = ChatPromptTemplate.from_messages([
+    ("system",
+     "Use the retrieved context to answer the question. "
+     "If you don't know, say you don't know.\n\n"
+     "Context:\n{context}"),
+    ("human", "{question}"),
+])
+
+def format_docs(docs):
+    return "\n\n".join(d.page_content for d in docs)
+
 def _normalize_gemini_model(model_id: str) -> str:
     if not model_id:
         return model_id
@@ -52,7 +69,7 @@ def get_embeddings(provider: str):
         return OpenAIEmbeddings()
     if provider_normalized == "gemini":
         # Google text embeddings model
-        return GoogleGenerativeAIEmbeddings(model=GOOGLE_EMBEDDINGS_MODEL)
+        return GoogleGenerativeAIEmbeddings(model=_normalize_gemini_model(GOOGLE_EMBEDDINGS_MODEL), vertexai=False)
     if provider_normalized == "huggingface":
         # Popular sentence transformer
         return HuggingFaceEmbeddings(model_name=HUGGINGFACE_EMBEDDINGS_MODEL)
@@ -109,10 +126,17 @@ async def ask_question(q: str, provider: str = "gemini"):
         llm = get_llm(provider)
     except Exception as e:
         return JSONResponse(status_code=400, content={"error": str(e)})
-
-    qa = RetrievalQA.from_chain_type(llm=llm, retriever=retriever)
+    rag_chain = (
+    {
+        "context": retriever | format_docs,
+        "question": RunnablePassthrough(),
+    }
+    | prompt
+    | llm
+    | StrOutputParser()
+    )
     try:
-        answer = qa.run(q)
+        answer = rag_chain.invoke(q)
     except Exception as e:
         # Retry with an alternative Gemini model if provider is gemini
         if (provider or "").lower() == "gemini":

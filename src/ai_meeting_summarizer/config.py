@@ -8,7 +8,7 @@ GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 GEMINI_FALLBACK_MODEL = os.getenv("GEMINI_FALLBACK_MODEL", "gemini-2.5-pro")
 
 # Google text embeddings model
-GOOGLE_EMBEDDINGS_MODEL = os.getenv("GOOGLE_EMBEDDINGS_MODEL", "models/text-embedding-004")
+GOOGLE_EMBEDDINGS_MODEL = os.getenv("GOOGLE_EMBEDDINGS_MODEL", "gemini-embedding-001")
 
 # Hugging Face generation repo
 HUGGINGFACEHUB_REPO_ID = os.getenv(

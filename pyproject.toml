@@ -2,29 +2,43 @@
 name = "ai_meeting_summarizer"
 version = "0.1.0"
 description = "A production-grade AI meeting summarizer"
+requires-python = ">=3.12,<3.13"
+
 dependencies = [
-    "fastapi",
-    "uvicorn",
-    "openai",
-    "langchain",
-    "langchain-community",
-    "langchain-openai",
-    "langchain-google-genai",
-    "faiss-cpu",
-    "python-dotenv",
-    "python-multipart",
-    "google-generativeai",
-    "huggingface-hub",
-    "streamlit"
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+  "python-dotenv>=1.0",
+  "python-multipart>=0.0.9",
+
+  # LangChain v1 ecosystem (modern)
+  "langchain>=1.0",
+  "langchain-core>=1.0",
+  "langchain-community>=0.4",
+  "langchain-openai>=0.3",
+  "langchain-huggingface>=1.0",
+  "langchain-google-genai>=4.0",
+
+  # Vector store
+  "faiss-cpu>=1.8",
+
+  # Model SDKs (keep what you actually use)
+  "openai>=1.0",
+  "huggingface-hub>=0.20",
+
+  # Google GenAI SDK (modern)
+  "google-genai>=0.3",
+
+  # Optional UI (only if you still use streamlit)
+  "streamlit>=1.30"
 ]
 
 [project.optional-dependencies]
 dev = [
-    "watchdog",
-    "pytest",
-    "black",
-    "mypy",
-    "ruff"
+  "watchdog",
+  "pytest",
+  "black",
+  "mypy",
+  "ruff"
 ]
 
 [build-system]
